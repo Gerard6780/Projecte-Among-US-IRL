@@ -1,4 +1,3 @@
-#include <Arduino.h>
 
 // ==========================================
 // CONFIGURACIÓN RÁPIDA
